@@ -164,6 +164,8 @@ _**> reset halt**_
 **target halted due to debug-request, current mode: Thread **
 **xPSR: 0x01000000 pc: 0x0800016c msp: 0x20005000**
 
+NOTE: If the chip flash is protected, you may also need to issue a "stm32f1x unlock" command.
+
 _**> flash write_image erase maple_mini_boot.bin  0x08000000**_
 
 **auto erase enabled**
