@@ -97,7 +97,7 @@ Next create a folder to put the openocd git repo in
 
 **cd openocd**
 
-**sudo apt-get install make libtool pkg-config autoconf automake texinfo**
+**sudo apt-get install make libtool pkg-config autoconf automake texinfo libusb-1.0-0-dev**
 
 **./bootstrap**
 
