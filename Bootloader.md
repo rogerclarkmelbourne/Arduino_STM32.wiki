@@ -31,7 +31,7 @@ Upload to RAM on Maple Mini and Maple boards was always almost completely useles
 
 # How to install the new bootloader:
 
-Currently there is 2 ways to install the new bootloader:
+Currently there are 2 ways to install the new bootloader:
 * Flash your board using USB to Serial or STLink (or another SWD device e.g. JTAG or Black Magic Probe etc).
 * If you use a Maple Mini or Maple Mini clone, you can update the bootloader by uploading the updater sketch
 
