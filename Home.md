@@ -2,6 +2,8 @@
 
 There is also experimental support for STM32F3 and STM32F4, however code for both of these devices is in early stages of development / porting, and only the STM32F1 is close to full support for the Arduino 1.0 API (and mostly compliant with the Arduino 1.6.x API)
 
+There is additional information at [wiki.stm32duino.com](http://wiki.stm32duino.com)
+
 [Installation](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation)
 
 [Supported hardware](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Supported-hardware)
