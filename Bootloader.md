@@ -31,8 +31,19 @@ Upload to RAM on Maple Mini and Maple boards was always almost completely useles
 
 # How to install the new bootloader:
 
-Currently the only way to install the new bootloader is to flash your board using USB to Serial or STLink (or another SWD device e.g. JTAG or Black Magic Probe etc).
+Currently there is 2 ways to install the new bootloader:
+* Flash your board using USB to Serial or STLink (or another SWD device e.g. JTAG or Black Magic Probe etc).
+* If you use a Maple Mini or Maple Mini clone, you can update the bootloader by uploading the updater sketch
 
+
+# Update using the updater sketch:
+1. Download the latest version of the sketch from this link:
+https://github.com/rogerclarkmelbourne/STM32duino-bootloader/blob/master/STM32F1/maple_mini_bootloaer_updater/maple_mini_bootloaer_updater.ino
+2. Upload the sketch to your Maple Mini (using upload option for Original Bootloader, since you are still using the original one until the update completes.
+3. Open the serial monitor, and follow the instructions given by the updater sketch.
+4. Once completed successfully, you can use the new uploader option in the boards menu to gain more available flash.
+
+# Update using USB to serial or ST Link:
 Firstly you need to download the Bootloader that matches your board See
 
 https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/STM32F1/binaries
