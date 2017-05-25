@@ -51,6 +51,7 @@ e.g. for Maple mini, the bootloader is maple_mini_boot20.bin
 
 If you have a generic board, not a Maple or Maple mini see the section in the wiki about the use of the stm32duino bootloader on generic boards
 
+Refer to [this page](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader) for detailed instruction how to flash the STM32duino bootloader.
 
 # How to revert to the original bootloader:
 
