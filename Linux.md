@@ -1,4 +1,4 @@
-###Update
+### Update
 
 This information applies to Linux users, using Maple mini boards, or anyone who has installed the new stm32duino bootloader onto any other board.
 
@@ -6,7 +6,7 @@ The repo now contains pre-compiled versions of dfu-util, so the instructions bel
 
 DFU is the protcol / system used to upload sketches.
 
-####Install on Linux should now only require these additional steps
+#### Install on Linux should now only require these additional steps
 
 After copying the Arduino_STM32 files to ~/Arduino/hardware open the shell / terminal and cd to ~/Arduino/hardware/Arduino_STM32/drivers/linux and run the 
 
