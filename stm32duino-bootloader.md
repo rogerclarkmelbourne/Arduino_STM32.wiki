@@ -2,7 +2,7 @@ The STM32duino bootloader, is an experimental bootloader, based on the Maple boo
 
 Credit also goes to @victor_pv for writing and testing the initial code to use PA12 to reset the USB on generic boards.
 
-#####Generic vs Maple boards
+##### Generic vs Maple boards
 "Maple" boards e.g. the Maple mini (and clones) and the Maple (and Maple clones) have hardware (2 transistors and several resistors), which is attached to the USB bus, and which the software uses to trigger a USB reset and re-enumeration.
 Generic board (non-Maple boards), don't have this additional hardware, however they normally have a USB connection.
 
@@ -24,7 +24,7 @@ The Button needs to be on pin PC14.
 If you have something attached to PC14 which will pull this pin high at boot time, you may need to rebuild the bootloader to change the pin for the Button, or remove the button functionality from the bootloader altogether.
 
 
-#####Installing the stm32duino bootloader 
+##### Installing the stm32duino bootloader 
 
 The bootloader bin needs to be "flashed" onto generic boards as they usually do not contain any form of bootloader. 
 
