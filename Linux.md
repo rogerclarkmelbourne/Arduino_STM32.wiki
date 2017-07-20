@@ -30,7 +30,7 @@ You may need to reboot after adding your user to the dialout group before it tak
 For support please register and post to www.STM32duino.com
 
 
-####OLD DFU information for reference purposes only ___________________
+#### OLD DFU information for reference purposes only ___________________
 
 DFU Util on most linux distro's won't work, possibly because its too old
 
