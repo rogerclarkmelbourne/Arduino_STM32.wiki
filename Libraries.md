@@ -1,13 +1,13 @@
 Currently the libraries that come with the IDE work, (with some caveats), However very few third party libraries have been tested, and its likely that many third party Libraries don't currently work (or even compile).
 
-####Built-in and Maple specific libraries
+#### Built-in and Maple specific libraries
 
 * SPI. Working. But lacks full Transaction support. Transactional SPI is a new feature to Arduino 1.6.x. Full support for Transactional SPI will be investigated when the functionality has matured and stabilized in the API.
 * I2C. Working, However this is a software (bit-banged) implementation, and has a maximum speed of around 250kbps. Speed improvements. Hardware I2C has been tested by some users, but is not integrated into the normal Wire library.
 * EEPROM. Tested, but data may not survive a reload of the sketch, as both the sketch and EEPROM data both reside in flash, and it will depend on the uploader, whether the data "page" is erased or not. (This aspect has jet to be fully tested)
 
 
-#####Tested and working
+##### Tested and working
 * Liquid Crystal I2C - tested and working
 * Liquid Crystal - I can't guarantee this works as this has not been tested.
 * I2CDev - Tested by me (Roger Clark)
@@ -24,7 +24,7 @@ Currently the libraries that come with the IDE work, (with some caveats), Howeve
 * Latest SdFat, modified version from https://github.com/victorpv/SdFat seems to work fine. If you want the best performance for large transfers, can use DMA mode, but that requires the latest SPI Library from https://github.com/victorpv/Arduino_STM32/tree/master/STM32F1/libraries/SPI . Does not need the updated SPI files if you don't use DMA mode. DMA can be enabled or disabled editing SdSpiSTM32F1.cpp, read the file to know what to modify.
 
 
-#####Not working
+##### Not working
 
 * RadioHead 
 * RTClock. This library is in the untested sub folder of Libraries, as it currently doesn't compile. It was sourced from GitHub ( see https://github.com/bubulindo/MapleRTC ), however to work, the library needs changes to the core of libmaple, and the replacement core files are not compatible with the latest version of libmaple. 
