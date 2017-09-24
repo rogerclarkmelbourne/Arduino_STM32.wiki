@@ -8,10 +8,10 @@ As the hardware designs for these boards is open source and available on the [Gi
 
 The Maple and Maple mini differ from other generic aka "minimum development" boards, as they have additional electronics connected to the USB connector. This additional hardware and the use of a custom bootloader, (developed by Leaflabs), allow the USB port to be used as a virtual Serial device and also allow uploads via USB (DFU)
 
-To use the Maple mini (including clones), windows drivers for both the USB Serial and DFU upload need to be installed.  See the installation page for how to install the drivers for Windows and the Linux usb device installation script. (Note OSX doesn't need any installation of drivers etc)
+To use the Maple mini (including clones), Windows drivers for both the USB Serial and DFU upload need to be installed.  See the installation page for how to install the drivers for Windows and the Linux USB device installation script. (Note OSX doesn't need any installation of drivers etc)
 
 
-####Changes from the original version of Maple IDE
+### Changes from the original version of Maple IDE
 
 Some changes have been made to the API to make everything more compatible with the Arduino API
 
