@@ -10,14 +10,14 @@ For that here are the Steps:
 
 ## 1. Get the Required Bootloader File
 
-Here is a **[link](https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/STM32F1/binaries)** to all the binary files 
+Here is a **[link](https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/binaries)** to all the binary files 
 available in precompiled form.
 
 The specific file needs to be selected.
 
 ### Selection Citeria
 
-If you have the above board most linkly the **LED is on PIN PC13** then the file to use is ***[generic_boot20_pc13.bin](https://github.com/rogerclarkmelbourne/STM32duino-bootloader/blob/master/STM32F1/binaries/generic_boot20_pc13.bin)***
+If you have the above board most linkly the **LED is on PIN PC13** then the file to use is ***[generic_boot20_pc13.bin](https://github.com/rogerclarkmelbourne/STM32duino-bootloader/blob/master/binaries/generic_boot20_pc13.bin)***
 
 Note this file also needs a **USB Disconnect** pin connected to **Pin PB9**
 
