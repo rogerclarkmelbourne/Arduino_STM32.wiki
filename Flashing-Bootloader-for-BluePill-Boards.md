@@ -80,12 +80,14 @@ To Flash the board. Here `generic_boot20_pc13.bin` needs to be replaced by the r
 
 ### Linux Command
 
-`./stlink/st-flash generic_boot20_pc13.bin 0x8000000`
+`./stlink/st-flash write generic_boot20_pc13.bin 0x8000000`
 
 `./upload-reset`
 
 To Flash the board. Here `generic_boot20_pc13.bin` needs to be replaced by the respective bin file selected earlier.
 The last command would reset the board to begin execution.
+
+*Note:* The new `write` keyword in the latest version of [texane/stlink](https://github.com/texane/stlink).
 
 
 ## Further Reading
