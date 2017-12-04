@@ -25,3 +25,4 @@ Note. If you do not see a Maple Serial com device, this is probably because the 
 * Arduino_STM32 folder must be placed inside ~/Documents/Arduino/hardware (note. if the hardware folder doesn't exist you will need to create it)
 * So you should get ~/Documents/Arduino/hardware/Arduino_STM32
 * Note. DFU util binaries have now been added to the repo, in tools/macosx/dfu-util, so there is no longer a need to install Homebrew to then install dfu-util, or to compile dfu-util from source.
+ * You may still need to install libusb, see: https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/256
