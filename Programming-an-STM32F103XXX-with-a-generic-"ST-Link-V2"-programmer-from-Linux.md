@@ -154,7 +154,7 @@ We have *complete* control, so we can now program the device... so why not flash
 
 Grab a suitable bootloader for the board from here.. 
 
-https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/STM32F1/binaries
+https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/binaries
 
 Then upload it to the device... halt it first... 
 
