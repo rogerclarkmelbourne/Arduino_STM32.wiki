@@ -64,9 +64,9 @@ Programmer  -> Target
 
 Ground (Green) -> GND
 
-SWDIO (Blue)   -> PA13
+SWDIO (Blue)   -> PA13 (D22 on Maple Mini)
 
-SWCLK (Yellow) -> PA14 
+SWCLK (Yellow) -> PA14 (D21 on Maple Mini)
 
 The exact location of these pins on your test board will perhaps be less than obvious, particularly since the pins on the STM32 are multifunctional, so refer to the [STM datasheet](http://www.st.com/web/en/resource/technical/document/datasheet/CD00161566.pdf) around page 32 and the schematic for your board for more information. 
 
