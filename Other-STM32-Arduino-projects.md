@@ -1,7 +1,7 @@
 There are quite a few other Arduino STM32 projects, some of which may be beneficial to this project or anyone using this project
 
 [https://github.com/danieleff/STM32GENERIC](https://github.com/danieleff/STM32GENERIC)
-Generic approach to STM32 boards started in April 2017. See this [thread](http://www.stm32duino.com/viewtopic.php?f=51&t=1966)(thread) on the forum. 
+Generic approach to STM32 boards started in April 2017. See this [thread](http://www.stm32duino.com/viewtopic.php?f=51&t=1966) on the forum for details. 
 
 [https://github.com/avikde/koduino](https://github.com/avikde/koduino) New development to GitHub at the start of December 2014. Currently only supports STM32F3xx series. There is intended support for STM32F4xxg .
 Looks to be one to watch.
