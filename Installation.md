@@ -1,6 +1,6 @@
 ### All OS's
 
-* Download and install the version 1.6.9 of the Arduino IDE from [here](http://arduino.cc/en/Main/Software)
+* Download and install the version 1.6.9 or 1.8.x of the Arduino IDE from [here](http://arduino.cc/en/Main/Software)
 * Run the IDE, and on the Tools menu, select the Boards manager, and install the Arduino Zero from the list of available boards. You must do this step, it installs the arm-none-eabi-g++ toolchain!
 * Download zip file containing the STM32 files from [here](https://github.com/rogerclarkmelbourne/Arduino_STM32/archive/master.zip)
 * Unzip to create the Arduino_STM32 folder
@@ -18,7 +18,7 @@ Note. If you do not see a Maple Serial com device, this is probably because the 
 #### Linux
 
 * Copy the Arduino_STM32 folder to the hardware folder in your Arduino sketches folder . If the hardware folder does not exist, please create one.
-* Run the udev rulues installation script in tools/linux/install.sh
+* Run the udev rules installation script in tools/linux/install.sh
 * Note. If you are uploading via USB to Serial or STLink etc, you may need to set the relevant permissions for your specific upload device in order to be able to use it from within the Arduino IDE. You may also need to change the udev rules for the device in question.
 
 #### Mac OSX
