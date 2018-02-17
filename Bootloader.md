@@ -38,7 +38,7 @@ Currently there are 2 ways to install the new bootloader:
 
 # Update using the updater sketch:
 1. Download the latest version of the sketch from this link:
-https://github.com/rogerclarkmelbourne/STM32duino-bootloader/blob/master/STM32F1/maple_mini_bootloaer_updater/maple_mini_bootloaer_updater.ino
+https://github.com/rogerclarkmelbourne/STM32duino-bootloader/blob/master/updater_stm32f1/updater_stm32f1.ino
 2. Upload the sketch to your Maple Mini (using upload option for Original Bootloader, since you are still using the original one until the update completes.
 3. Open the serial monitor, and follow the instructions given by the updater sketch.
 4. Once completed successfully, you can use the new uploader option in the boards menu to gain more available flash.
