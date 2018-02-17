@@ -46,7 +46,7 @@ https://github.com/rogerclarkmelbourne/STM32duino-bootloader/blob/master/updater
 # Update using USB to serial or ST Link:
 Firstly you need to download the Bootloader that matches your board See
 
-https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/STM32F1/binaries
+https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/binaries
 e.g. for Maple mini, the bootloader is maple_mini_boot20.bin
 
 If you have a generic board, not a Maple or Maple mini see the section in the wiki about the use of the stm32duino bootloader on generic boards
