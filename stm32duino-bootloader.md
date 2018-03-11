@@ -21,7 +21,7 @@ Notes
 
 (2) You can optionally fit a button which will force the bootloader into "perpetual bootloader mode". This is the leaflabs name for the bootloader being forced into waiting for a DFU upload, rather then exiting the bootloder 1/2 second after startup, and running the user code (at 0x8002000).
 The Button needs to be on pin PC14.
-If you have something attached to PC14 which will pull this pin high at boot time, you may need to rebuild the bootloader to change the pin for the Button, or remove the button functionality from the bootloader altogether.
+If you don't have something attached to PC14 which will pull this pin high at boot time, you may need to rebuild the bootloader to change the pin for the Button, or remove the button functionality from the bootloader altogether.
 
 
 ##### Installing the stm32duino bootloader 
