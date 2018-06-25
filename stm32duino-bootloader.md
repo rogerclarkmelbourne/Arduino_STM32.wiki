@@ -7,7 +7,7 @@ Credit also goes to @victor_pv for writing and testing the initial code to use P
 Generic board (non-Maple boards), don't have this additional hardware, however they normally have a USB connection.
 
 Installable binaries for the stm32duino bootloader can be found at 
-https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/STM32F1/binaries
+https://github.com/rogerclarkmelbourne/STM32duino-bootloader/tree/master/binaries
 
 There are 2 main versions of the bootloader, the versions starting with the word "maple" operate with the Maple USB reset hardware, and the versions with starting with the word "generic" use GPIO to control PA12 (USB D+) in order to reset the USB bus.
 
