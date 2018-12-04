@@ -62,7 +62,7 @@ Copy the firmware file **generic_boot20_pc13.bin** or what ever in your case to 
 
 `(Arduino)\hardware\Arduino_STM32-master\tools\win` - **Windows**
 
-In case of windows this would correct in case of linux use the specifc directory.
+In case of windows this would correct in case of linux use the specific directory.
 
 `(Arduino)\hardware\Arduino_STM32-master\tools\linux64` - **Linux 64-bit**
 
