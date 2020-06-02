@@ -2,7 +2,9 @@
 
 ![Cheap STM32 Board](http://s1.bild.me/bilder/110417/88150221486874340.jpg)
 
-These boards are low cost and very well supported by **[STM32 Arduino](https://github.com/rogerclarkmelbourne/Arduino_STM32)**
+~~These boards are low cost and very well supported by **[STM32 Arduino](https://github.com/rogerclarkmelbourne/Arduino_STM32)**~~
+
+Officially Supported now at **[STM32duino](https://github.com/stm32duino/Arduino_Core_STM32)**
 
 One needs to flash the Bootloader to make this board work with modified **MAPLE booloader**.
 
