@@ -1,6 +1,6 @@
 # Flash bootloader for Cheap STM32F103C8T boards (BluePill board)
 
-![Cheap STM32 Board](http://s1.bild.me/bilder/110417/88150221486874340.jpg)
+![Cheap STM32 Board](https://www.bild.me/bilder/110417/88150221486874340.jpg)
 
 ~~These boards are low cost and very well supported by **[STM32 Arduino](https://github.com/rogerclarkmelbourne/Arduino_STM32)**~~
 
@@ -29,7 +29,7 @@ Note this file also needs a **USB Disconnect** pin connected to **Pin PB9**
 
 Figure shows the modification needed for the `R10` resistance that comes populated on the board.
 
-![USB Resistor Mod](http://s1.bild.me/bilder/110417/2401149STM32_Blue_Pill_bottom.jpg)
+![USB Resistor Mod](https://www.bild.me/bilder/110417/2401149STM32_Blue_Pill_bottom.jpg)
 
 One needs to replace this to a **1.5k** resistance.
 
@@ -43,7 +43,7 @@ This is the **USB D+** line of the MCU.
 
 Here is a picture showing the MOD
 
-![Modification for USB](http://s1.bild.me/bilder/110417/3203170USB-Jumper-MOD.png)
+![Modification for USB](https://www.bild.me/bilder/110417/3203170USB-Jumper-MOD.png)
 
 Though this would work, but the USB reset some times fails with this MOD.
 
@@ -53,7 +53,7 @@ One needs to disconnect the board from USB and then reconnect to recover some ti
 
 Figure shows the **circuit needed** for ***USB Connection to STM32F103C8T boards***:
 
-![USB](http://s1.bild.me/bilder/110417/9787895Usb-connfor-STM32F103C8T-Cheap-boards.JPG)
+![USB](https://www.bild.me/bilder/110417/9787895Usb-connfor-STM32F103C8T-Cheap-boards.JPG)
 
 
 ## 2. Setting up the Firmware
