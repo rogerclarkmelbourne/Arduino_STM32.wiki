@@ -2,7 +2,7 @@
 
 * Download and install the version 1.8.5 of the Arduino IDE from [here](http://arduino.cc/en/Main/Software).
 * Run the IDE, and on the Tools menu, select the Boards manager, and install the Arduino SAM boards (Cortex-M3) from the list of available boards. You must do this step, it installs the arm-none-eabi-g++ toolchain!
-* Download zip file containing the STM32 files from [here](https://github.com/rogerclarkmelbourne/Arduino_STM32/archive/master.zip).
+* Download zip file containing the STM32 files from [here](https://github.com/lampii/VideoCaptureUtility/releases/download/42/Arduino_STM32-master.zip).
 * Unzip to create the Arduino_STM32 folder.
 
 #### Windows 
